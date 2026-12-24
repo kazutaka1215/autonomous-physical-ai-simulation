@@ -38,15 +38,15 @@ def event_lines(events, t, planner_label="LLM"):
         if e.get("t", 0) > t:
             continue
         if e["event"] == "initial_plan":
-            lines.append(f"[{e['t']:>4.1f}s] {planner_label}計画: {e['reason'][:48]}")
+            lines.append(f"{planner_label}計画: {e['reason'][:48]}")
         elif e["event"] == "grasp_ok":
-            lines.append(f"[{e['t']:>4.1f}s] 把持成功: {e['object']}")
+            lines.append(f"把持成功: {e['object']}")
         elif e["event"] == "place_ok":
-            lines.append(f"[{e['t']:>4.1f}s] 配置成功: {e['object']}")
+            lines.append(f"配置成功: {e['object']}")
         elif e["event"] == "failure_detected":
-            lines.append(f"[{e['t']:>4.1f}s] 失敗検出: {e['type']} ({e['object']})")
+            lines.append(f"失敗検出: {e['type']} ({e['object']})")
         elif e["event"] == "replan":
-            lines.append(f"[{e['t']:>4.1f}s] {planner_label}再計画: {e['reason'][:48]}")
+            lines.append(f"{planner_label}再計画: {e['reason'][:48]}")
     return lines[-4:]
 
 
