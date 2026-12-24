@@ -60,7 +60,7 @@ API障害への対策として再試行の仕組みを追加した。
 ## 成果物
 
 - ソースコード: GitHubリポジトリ: https://github.com/kazutaka1215/autonomous-physical-ai-simulation
-- デモ動画: YouTube（提出時にURL記入）
+- デモ動画: https://www.youtube.com/watch?v=6jTM5qPvwgk
 
 ## 出典
 
