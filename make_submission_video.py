@@ -53,8 +53,8 @@ def main():
             f.write(f"file '{os.path.abspath(p)}'\n")
     subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "/tmp/concat.txt",
                     "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "20",
-                    "submission_video_v2.mp4"], check=True, capture_output=True)
-    print("wrote submission_video_v2.mp4")
+                    "submission_video_v3.mp4"], check=True, capture_output=True)
+    print("wrote submission_video_v3.mp4")
 
 
 if __name__ == "__main__":

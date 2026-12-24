@@ -102,19 +102,20 @@ def main():
         raw = event_lines(result["events"], t, "LLM" if args.planner == "llm" else "ルール")
         lines = []
         for ev in raw:
+            is_fail = ev.startswith("失敗検出")
             line = ev
             while draw.textlength(line, font=font_small) > int(args.width * 0.80) and len(line) > 10:
                 cut = len(line)
                 while cut > 10 and draw.textlength(line[:cut], font=font_small) > int(args.width * 0.80):
                     cut -= 1
-                lines.append(line[:cut]); line = "  " + line[cut:]
-            lines.append(line)
+                lines.append((line[:cut], is_fail)); line = "  " + line[cut:]
+            lines.append((line, is_fail))
         lines = lines[-5:]
         if lines:
             y0 = args.height - 24 * len(lines) - 14
             draw.rectangle([0, y0 - 6, args.width, args.height], fill=(0, 0, 0, 170))
-            for i, line in enumerate(lines):
-                color = (255, 120, 120) if "失敗" in line else (255, 255, 255)
+            for i, (line, is_fail) in enumerate(lines):
+                color = (255, 120, 120) if is_fail else (255, 255, 255)
                 draw.text((14, y0 + i * 24), line, font=font_small, fill=color)
         writer.append_data(np.asarray(im))
     writer.close()
