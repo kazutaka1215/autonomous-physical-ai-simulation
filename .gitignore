@@ -1,0 +1,10 @@
+__pycache__/
+*.mp4
+models/franka_panda/scene_pick.xml
+models/franka_panda/scene_sort.xml
+.venv/
+models/franka_panda/assets/
+*.pdf
+youtube_draft.txt
+final_*_result.json
+demo_drop_result.json

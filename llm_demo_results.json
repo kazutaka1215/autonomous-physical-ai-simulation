@@ -1,0 +1,400 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "llm_calls": 5,
+  "usage": {
+    "prompt_tokens": 2056,
+    "output_tokens": 570
+  },
+  "results": [
+    {
+      "success": true,
+      "events": [
+        {
+          "event": "initial_plan",
+          "plan": [
+            {
+              "skill": "grasp",
+              "object": "red_cube"
+            },
+            {
+              "skill": "place",
+              "object": "red_cube"
+            },
+            {
+              "skill": "grasp",
+              "object": "blue_cube"
+            },
+            {
+              "skill": "place",
+              "object": "blue_cube"
+            },
+            {
+              "skill": "grasp",
+              "object": "green_cube"
+            },
+            {
+              "skill": "place",
+              "object": "green_cube"
+            }
+          ],
+          "reason": "すべてのキューブをそれぞれの色別ゾーンに仕分けるため、赤、青、緑の順に把持と配置を行います。"
+        },
+        {
+          "event": "grasp_ok",
+          "object": "red_cube"
+        },
+        {
+          "event": "place_ok",
+          "object": "red_cube"
+        },
+        {
+          "event": "grasp_ok",
+          "object": "blue_cube"
+        },
+        {
+          "event": "place_ok",
+          "object": "blue_cube"
+        },
+        {
+          "event": "grasp_ok",
+          "object": "green_cube"
+        },
+        {
+          "event": "place_ok",
+          "object": "green_cube"
+        }
+      ],
+      "failures": 0,
+      "replans": 0,
+      "final_state": {
+        "hand": [
+          0.481,
+          -0.279,
+          0.335
+        ],
+        "gripper_opening": 0.04,
+        "cubes": {
+          "red_cube": [
+            0.417,
+            0.256,
+            0.025
+          ],
+          "blue_cube": [
+            0.545,
+            0.256,
+            0.025
+          ],
+          "green_cube": [
+            0.475,
+            -0.275,
+            0.025
+          ]
+        },
+        "targets": {
+          "red_cube": [
+            0.42,
+            0.26
+          ],
+          "blue_cube": [
+            0.55,
+            0.26
+          ],
+          "green_cube": [
+            0.48,
+            -0.28
+          ]
+        }
+      },
+      "trial": "llm_normal",
+      "wall_sec": 17.0
+    },
+    {
+      "success": true,
+      "events": [
+        {
+          "event": "initial_plan",
+          "plan": [
+            {
+              "skill": "grasp",
+              "object": "red_cube"
+            },
+            {
+              "skill": "place",
+              "object": "red_cube"
+            },
+            {
+              "skill": "grasp",
+              "object": "blue_cube"
+            },
+            {
+              "skill": "place",
+              "object": "blue_cube"
+            },
+            {
+              "skill": "grasp",
+              "object": "green_cube"
+            },
+            {
+              "skill": "place",
+              "object": "green_cube"
+            }
+          ],
+          "reason": "すべてのキューブをそれぞれの色別ゾーンに順番に仕分けます。"
+        },
+        {
+          "event": "failure_detected",
+          "type": "grasp_failed",
+          "object": "red_cube",
+          "cube_position": [
+            0.503,
+            -0.05,
+            0.025
+          ]
+        },
+        {
+          "event": "replan",
+          "plan": [
+            {
+              "skill": "grasp",
+              "object": "red_cube"
+            },
+            {
+              "skill": "place",
+              "object": "red_cube"
+            },
+            {
+              "skill": "grasp",
+              "object": "blue_cube"
+            },
+            {
+              "skill": "place",
+              "object": "blue_cube"
+            },
+            {
+              "skill": "grasp",
+              "object": "green_cube"
+            },
+            {
+              "skill": "place",
+              "object": "green_cube"
+            }
+          ],
+          "reason": "赤キューブの掴み失敗をリトライし、その後青と緑のキューブを順に仕分けます。"
+        },
+        {
+          "event": "grasp_ok",
+          "object": "red_cube"
+        },
+        {
+          "event": "place_ok",
+          "object": "red_cube"
+        },
+        {
+          "event": "grasp_ok",
+          "object": "blue_cube"
+        },
+        {
+          "event": "place_ok",
+          "object": "blue_cube"
+        },
+        {
+          "event": "grasp_ok",
+          "object": "green_cube"
+        },
+        {
+          "event": "place_ok",
+          "object": "green_cube"
+        }
+      ],
+      "failures": 1,
+      "replans": 1,
+      "final_state": {
+        "hand": [
+          0.481,
+          -0.279,
+          0.335
+        ],
+        "gripper_opening": 0.04,
+        "cubes": {
+          "red_cube": [
+            0.417,
+            0.256,
+            0.025
+          ],
+          "blue_cube": [
+            0.545,
+            0.256,
+            0.025
+          ],
+          "green_cube": [
+            0.475,
+            -0.275,
+            0.025
+          ]
+        },
+        "targets": {
+          "red_cube": [
+            0.42,
+            0.26
+          ],
+          "blue_cube": [
+            0.55,
+            0.26
+          ],
+          "green_cube": [
+            0.48,
+            -0.28
+          ]
+        }
+      },
+      "trial": "llm_grasp_offset_recovery",
+      "wall_sec": 11.5
+    },
+    {
+      "success": true,
+      "events": [
+        {
+          "event": "initial_plan",
+          "plan": [
+            {
+              "skill": "grasp",
+              "object": "red_cube"
+            },
+            {
+              "skill": "place",
+              "object": "red_cube"
+            },
+            {
+              "skill": "grasp",
+              "object": "blue_cube"
+            },
+            {
+              "skill": "place",
+              "object": "blue_cube"
+            },
+            {
+              "skill": "grasp",
+              "object": "green_cube"
+            },
+            {
+              "skill": "place",
+              "object": "green_cube"
+            }
+          ],
+          "reason": "すべてのキューブをそれぞれの色別ゾーンに仕分けます。"
+        },
+        {
+          "event": "grasp_ok",
+          "object": "red_cube"
+        },
+        {
+          "event": "failure_detected",
+          "type": "cube_dropped",
+          "object": "red_cube",
+          "cube_position": [
+            0.49,
+            -0.049,
+            0.025
+          ]
+        },
+        {
+          "event": "replan",
+          "plan": [
+            {
+              "skill": "grasp",
+              "object": "red_cube"
+            },
+            {
+              "skill": "place",
+              "object": "red_cube"
+            },
+            {
+              "skill": "grasp",
+              "object": "blue_cube"
+            },
+            {
+              "skill": "place",
+              "object": "blue_cube"
+            },
+            {
+              "skill": "grasp",
+              "object": "green_cube"
+            },
+            {
+              "skill": "place",
+              "object": "green_cube"
+            }
+          ],
+          "reason": "赤キューブの落下後、全キューブが未配置のため最初から仕分けをやり直します。"
+        },
+        {
+          "event": "grasp_ok",
+          "object": "red_cube"
+        },
+        {
+          "event": "place_ok",
+          "object": "red_cube"
+        },
+        {
+          "event": "grasp_ok",
+          "object": "blue_cube"
+        },
+        {
+          "event": "place_ok",
+          "object": "blue_cube"
+        },
+        {
+          "event": "grasp_ok",
+          "object": "green_cube"
+        },
+        {
+          "event": "place_ok",
+          "object": "green_cube"
+        }
+      ],
+      "failures": 1,
+      "replans": 1,
+      "final_state": {
+        "hand": [
+          0.481,
+          -0.279,
+          0.335
+        ],
+        "gripper_opening": 0.04,
+        "cubes": {
+          "red_cube": [
+            0.417,
+            0.256,
+            0.025
+          ],
+          "blue_cube": [
+            0.545,
+            0.256,
+            0.025
+          ],
+          "green_cube": [
+            0.475,
+            -0.275,
+            0.025
+          ]
+        },
+        "targets": {
+          "red_cube": [
+            0.42,
+            0.26
+          ],
+          "blue_cube": [
+            0.55,
+            0.26
+          ],
+          "green_cube": [
+            0.48,
+            -0.28
+          ]
+        }
+      },
+      "trial": "llm_drop_recovery",
+      "wall_sec": 9.0
+    }
+  ]
+}

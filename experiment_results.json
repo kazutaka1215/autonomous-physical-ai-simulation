@@ -1,0 +1,347 @@
+[
+  {
+    "success": true,
+    "events": [
+      {
+        "event": "grasp_ok",
+        "object": "red_cube",
+        "attempt": 1
+      },
+      {
+        "event": "place_ok",
+        "object": "red_cube",
+        "attempt": 1
+      },
+      {
+        "event": "grasp_ok",
+        "object": "blue_cube",
+        "attempt": 1
+      },
+      {
+        "event": "place_ok",
+        "object": "blue_cube",
+        "attempt": 1
+      },
+      {
+        "event": "grasp_ok",
+        "object": "green_cube",
+        "attempt": 1
+      },
+      {
+        "event": "place_ok",
+        "object": "green_cube",
+        "attempt": 1
+      }
+    ],
+    "failures": 0,
+    "recoveries": 0,
+    "final_state": {
+      "hand": [
+        0.481,
+        -0.279,
+        0.335
+      ],
+      "gripper_opening": 0.04,
+      "cubes": {
+        "red_cube": [
+          0.417,
+          0.256,
+          0.025
+        ],
+        "blue_cube": [
+          0.545,
+          0.256,
+          0.025
+        ],
+        "green_cube": [
+          0.475,
+          -0.275,
+          0.025
+        ]
+      },
+      "targets": {
+        "red_cube": [
+          0.42,
+          0.26
+        ],
+        "blue_cube": [
+          0.55,
+          0.26
+        ],
+        "green_cube": [
+          0.48,
+          -0.28
+        ]
+      }
+    },
+    "trial": "normal_sort",
+    "wall_sec": 1.6,
+    "sim_sec": 24.6
+  },
+  {
+    "success": true,
+    "events": [
+      {
+        "event": "grasp_failed",
+        "object": "red_cube",
+        "attempt": 1,
+        "observed": [
+          0.503,
+          -0.05,
+          0.025
+        ]
+      },
+      {
+        "event": "replan",
+        "reason": "re-observe cube position and re-grasp",
+        "object": "red_cube"
+      },
+      {
+        "event": "grasp_ok",
+        "object": "red_cube",
+        "attempt": 2
+      },
+      {
+        "event": "place_ok",
+        "object": "red_cube",
+        "attempt": 1
+      },
+      {
+        "event": "grasp_ok",
+        "object": "blue_cube",
+        "attempt": 1
+      },
+      {
+        "event": "place_ok",
+        "object": "blue_cube",
+        "attempt": 1
+      },
+      {
+        "event": "grasp_ok",
+        "object": "green_cube",
+        "attempt": 1
+      },
+      {
+        "event": "place_ok",
+        "object": "green_cube",
+        "attempt": 1
+      }
+    ],
+    "failures": 1,
+    "recoveries": 1,
+    "final_state": {
+      "hand": [
+        0.481,
+        -0.279,
+        0.335
+      ],
+      "gripper_opening": 0.04,
+      "cubes": {
+        "red_cube": [
+          0.417,
+          0.256,
+          0.025
+        ],
+        "blue_cube": [
+          0.545,
+          0.256,
+          0.025
+        ],
+        "green_cube": [
+          0.475,
+          -0.275,
+          0.025
+        ]
+      },
+      "targets": {
+        "red_cube": [
+          0.42,
+          0.26
+        ],
+        "blue_cube": [
+          0.55,
+          0.26
+        ],
+        "green_cube": [
+          0.48,
+          -0.28
+        ]
+      }
+    },
+    "trial": "grasp_offset_recovery",
+    "wall_sec": 1.9,
+    "sim_sec": 29.0
+  },
+  {
+    "success": true,
+    "events": [
+      {
+        "event": "grasp_ok",
+        "object": "red_cube",
+        "attempt": 1
+      },
+      {
+        "event": "drop_detected",
+        "object": "red_cube",
+        "observed": [
+          0.49,
+          -0.049,
+          0.025
+        ]
+      },
+      {
+        "event": "replan",
+        "reason": "cube dropped; re-grasp at observed position",
+        "object": "red_cube"
+      },
+      {
+        "event": "place_ok",
+        "object": "red_cube",
+        "attempt": 1
+      },
+      {
+        "event": "grasp_ok",
+        "object": "blue_cube",
+        "attempt": 1
+      },
+      {
+        "event": "place_ok",
+        "object": "blue_cube",
+        "attempt": 1
+      },
+      {
+        "event": "grasp_ok",
+        "object": "green_cube",
+        "attempt": 1
+      },
+      {
+        "event": "place_ok",
+        "object": "green_cube",
+        "attempt": 1
+      }
+    ],
+    "failures": 1,
+    "recoveries": 1,
+    "final_state": {
+      "hand": [
+        0.481,
+        -0.279,
+        0.335
+      ],
+      "gripper_opening": 0.04,
+      "cubes": {
+        "red_cube": [
+          0.417,
+          0.256,
+          0.025
+        ],
+        "blue_cube": [
+          0.545,
+          0.256,
+          0.025
+        ],
+        "green_cube": [
+          0.475,
+          -0.275,
+          0.025
+        ]
+      },
+      "targets": {
+        "red_cube": [
+          0.42,
+          0.26
+        ],
+        "blue_cube": [
+          0.55,
+          0.26
+        ],
+        "green_cube": [
+          0.48,
+          -0.28
+        ]
+      }
+    },
+    "trial": "drop_recovery",
+    "wall_sec": 1.9,
+    "sim_sec": 30.0
+  },
+  {
+    "success": true,
+    "events": [
+      {
+        "event": "grasp_ok",
+        "object": "red_cube",
+        "attempt": 1
+      },
+      {
+        "event": "place_ok",
+        "object": "red_cube",
+        "attempt": 1
+      },
+      {
+        "event": "grasp_ok",
+        "object": "blue_cube",
+        "attempt": 1
+      },
+      {
+        "event": "place_ok",
+        "object": "blue_cube",
+        "attempt": 1
+      },
+      {
+        "event": "grasp_ok",
+        "object": "green_cube",
+        "attempt": 1
+      },
+      {
+        "event": "place_ok",
+        "object": "green_cube",
+        "attempt": 1
+      }
+    ],
+    "failures": 0,
+    "recoveries": 0,
+    "final_state": {
+      "hand": [
+        0.481,
+        -0.279,
+        0.335
+      ],
+      "gripper_opening": 0.04,
+      "cubes": {
+        "red_cube": [
+          0.417,
+          0.256,
+          0.025
+        ],
+        "blue_cube": [
+          0.545,
+          0.256,
+          0.025
+        ],
+        "green_cube": [
+          0.475,
+          -0.276,
+          0.025
+        ]
+      },
+      "targets": {
+        "red_cube": [
+          0.42,
+          0.26
+        ],
+        "blue_cube": [
+          0.55,
+          0.26
+        ],
+        "green_cube": [
+          0.48,
+          -0.28
+        ]
+      }
+    },
+    "trial": "shifted_positions",
+    "wall_sec": 1.4,
+    "sim_sec": 24.6
+  }
+]
