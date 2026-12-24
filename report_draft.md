@@ -3,7 +3,7 @@
 LLMエージェントによる自律的なロボット行動・失敗復旧システム
 
 Physical AI応用2講座 最終課題「AI×ロボティクスによる創造的タスクの実現」
-omnicampusアカウント名: TakaokaKazuhiro
+omnicampusアカウント名: （提出用PDFに記載）
 
 ## 1. 概要
 

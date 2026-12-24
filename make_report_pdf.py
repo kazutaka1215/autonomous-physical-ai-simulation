@@ -18,7 +18,7 @@ pre { background: #f4f6f8; padding: 3mm; font-size: 8.5pt; line-height: 1.45;
 code { font-family: "Noto Sans CJK JP", monospace; }
 """
 
-def build(src="report_draft.md", out="PAI応用2最終課題_TakaokaKazuhiro.pdf"):
+def build(src="report_draft.md", out="report.pdf"):
     md = open(src, encoding="utf-8").read()
     html_body = markdown.markdown(md, extensions=["tables", "fenced_code"])
     html = (f"<!DOCTYPE html><html lang='ja'><head><meta charset='utf-8'>"
